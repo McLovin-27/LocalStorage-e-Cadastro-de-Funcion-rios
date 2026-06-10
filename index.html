@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Funcionários</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>👥 Cadastro de Funcionários</h1>
+    <p class="subtitle">Gerencie sua equipe com facilidade</p>
+  </header>
+
+  <main>
+    <!-- Formulário de cadastro -->
+    <section class="form-section">
+      <h2>Novo Funcionário</h2>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" placeholder="Ex: Ana Souza" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="Ex: ana@empresa.com" />
+        </div>
+        <div class="form-group">
+          <label for="cargo">Cargo</label>
+          <input type="text" id="cargo" placeholder="Ex: Analista de Dados" />
+        </div>
+        <div class="form-group">
+          <label for="departamento">Departamento</label>
+          <input type="text" id="departamento" placeholder="Ex: Financeiro" />
+        </div>
+        <div class="form-group">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="Mínimo 6 caracteres" />
+        </div>
+      </div>
+      <button id="btn-cadastrar" onclick="cadastrarFuncionario()">
+        + Cadastrar Funcionário
+      </button>
+      <p id="mensagem-feedback" class="feedback"></p>
+    </section>
+
+    <!-- Contador e lista -->
+    <section class="lista-section">
+      <div class="lista-header">
+        <h2>Funcionários Cadastrados</h2>
+        <span id="contador" class="contador">0 funcionários</span>
+      </div>
+      <div id="lista-funcionarios" class="cards-grid">
+        <!-- Cards gerados dinamicamente pelo JS -->
+      </div>
+      <p id="mensagem-vazia" class="vazia">Nenhum funcionário cadastrado ainda. Use o formulário acima para começar!</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
